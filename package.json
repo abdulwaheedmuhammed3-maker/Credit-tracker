@@ -1,0 +1,2 @@
+{"name":"runtime-feature-flag-demo","version":"1.0.0","private":true,"description":"Tiny runtime-configured feature flag example","scripts":{"start":"node server.js","test":"node --test"},"engines":{"node":">=18"}}
+
